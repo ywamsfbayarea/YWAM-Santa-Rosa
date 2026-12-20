@@ -1,0 +1,16 @@
+{
+ "home_redirect": "https://www.ywamsantarosa.org/",
+ "rate_limited_responses": 0,
+ "generators": [
+  "Wix.com Website Builder"
+ ],
+ "script_hosts": [
+  "browser.sentry-cdn.com",
+  "static.parastorage.com"
+ ],
+ "pages_crawled": 45,
+ "sitemap_urls": 42,
+ "not_crawled": [],
+ "crawled_at": "2026-12-20T21:00:54Z",
+ "base": "https://www.ywamsantarosa.org"
+}

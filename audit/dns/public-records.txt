@@ -1,0 +1,68 @@
+# Public DNS records for ywamsantarosa.org (looked up 2026-12-20T21:21:22Z over DNS-over-HTTPS at cloudflare-dns.com; read-only)
+
+## ywamsantarosa.org NS
+ywamsantarosa.org NS ns12.wixdns.net.
+ywamsantarosa.org NS ns13.wixdns.net.
+
+## ywamsantarosa.org A
+ywamsantarosa.org A 185.230.63.107
+ywamsantarosa.org A 185.230.63.171
+ywamsantarosa.org A 185.230.63.186
+
+## ywamsantarosa.org MX
+ywamsantarosa.org MX 10 aspmx.l.google.com.
+
+## ywamsantarosa.org TXT
+ywamsantarosa.org TXT "google-site-verification=ZnzR1KNKM1MuqKkF5NI5Beefi2sut_H478Ka0QJtKjU"
+ywamsantarosa.org TXT "google-site-verification=nnq4WFhxFITWiSQqyQAj2c0HXfB4t1J37BaJhmo8z0"
+ywamsantarosa.org TXT "google-site-verification=nnq4WFhxFITWiSQqyQAlj2c0HXfB4t1J37BaJhmo8z0"
+ywamsantarosa.org TXT "v=spf1 include:_spf.google.com ~all"
+
+## ywamsantarosa.org SOA
+ywamsantarosa.org SOA ns12.wixdns.net. (contact redacted)
+
+## www.ywamsantarosa.org NS
+cdn3.wixdns.net CNAME cfd.wixdns.net.
+www.ywamsantarosa.org CNAME cdn3.wixdns.net.
+
+## www.ywamsantarosa.org A
+cdn3.wixdns.net CNAME cfd.wixdns.net.
+cfd.wixdns.net A 162.159.143.12
+cfd.wixdns.net A 172.66.3.8
+www.ywamsantarosa.org CNAME cdn3.wixdns.net.
+
+## www.ywamsantarosa.org AAAA
+cdn3.wixdns.net CNAME cfd.wixdns.net.
+www.ywamsantarosa.org CNAME cdn3.wixdns.net.
+
+## www.ywamsantarosa.org CNAME
+www.ywamsantarosa.org CNAME cdn3.wixdns.net.
+
+## www.ywamsantarosa.org MX
+cdn3.wixdns.net CNAME cfd.wixdns.net.
+www.ywamsantarosa.org CNAME cdn3.wixdns.net.
+
+## www.ywamsantarosa.org TXT
+cdn3.wixdns.net CNAME cfd.wixdns.net.
+www.ywamsantarosa.org CNAME cdn3.wixdns.net.
+
+## www.ywamsantarosa.org SOA
+cdn3.wixdns.net CNAME cfd.wixdns.net.
+www.ywamsantarosa.org CNAME cdn3.wixdns.net.
+
+## www.ywamsantarosa.org CAA
+cdn3.wixdns.net CNAME cfd.wixdns.net.
+www.ywamsantarosa.org CNAME cdn3.wixdns.net.
+
+## _dmarc.ywamsantarosa.org TXT
+_dmarc.ywamsantarosa.org TXT "v=DMARC1; p=none;"
+
+## Registration (RDAP)
+Registrar: Tucows Domains Inc.
+transfer: 2025-05-21
+expiration: 2028-01-13
+registration: 2021-01-13
+last changed: 2026-12-19
+last update of RDAP database: 2026-12-20
+Name servers: ns12.wixdns.net, ns13.wixdns.net
+Status: client transfer prohibited, client update prohibited

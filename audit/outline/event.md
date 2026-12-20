@@ -1,0 +1,17 @@
+# https://www.ywamsantarosa.org/event
+
+Title: Events | Youth With A Mission Santa Rosa
+Description: 
+
+## Section 1 comp-m98uth45
+
+- IMG 11062b_9d06772b885c4a439f8c20545b64a895~mv2.jpg alt="Garden Party" 980x352
+- h1: Events
+- h1: Events
+
+## Section 2 comp-m98uth5e1
+
+- li: Tue, Jan 19Third Tuesday Prayer (Jan) / (NEW!) YWAM Santa Rosa<a href="/event-details-registration/third-tuesday-prayer-jan">More Info</a>Jan 19, 2027, 6:00 PM – 7:30 PM(NEW!) YWAM Santa Rosa, 4747 Sunshine Ave, Santa Rosa, CA 95409, USAJoin us every third Tuesday of the month as we gather for a time of prayer and worship for YWAM Santa Rosa, our city, and the nations. These evenings are an opportunity to seek God’s heart together, stand in unity for His purposes, and intercede for the work He is doing locally and globally.<a href="https://www.facebook.com/sharer/sharer.php?u=https://www.ywamsantarosa.org/event-details-registration/third-tuesday-prayer-jan&quote=Check%20out%20this%20event.%20Hope%20to%20see%20you%20there!"></a><a href="https://twitter.com/intent/tweet?url=https://www.ywamsantarosa.org/event-details-registration/third-tuesday-prayer-jan&text=Check%20out%20this%20event.%20Hope%20to%20see%20you%20there!"></a><a href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.ywamsantarosa.org%2Fevent-details-registration%2Fthird-tuesday-prayer-jan"></a>
+- li: Sun, Mar 14Spring Break Missions Trip / King's Kids<a href="/event-details-registration/spring-break-missions-trip">More Info</a>Mar 14, 2027, 4:00 PM – Mar 19, 2027, 8:00 PMKing's Kids, 936 W Sunset Rd, El Paso, TX 79922, USAAn unforgettable spring break outreach to El Paso, TX. Involving youth in evangelism, community service, positive peer influence, cultural education programs and leadership training. We teach youth to share their faith in Jesus and serve others.<a href="https://www.facebook.com/sharer/sharer.php?u=https://www.ywamsantarosa.org/event-details-registration/spring-break-missions-trip&quote=Check%20out%20this%20event.%20Hope%20to%20see%20you%20there!"></a><a href="https://twitter.com/intent/tweet?url=https://www.ywamsantarosa.org/event-details-registration/spring-break-missions-trip&text=Check%20out%20this%20event.%20Hope%20to%20see%20you%20there!"></a><a href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.ywamsantarosa.org%2Fevent-details-registration%2Fspring-break-missions-trip"></a>
+- li: Date and time is TBDBible Equip Study (sign-up) / (NEW!) YWAM Santa Rosa<a href="/event-details-registration/bible-equip-study-sign-up">More Info</a>Date and time is TBD(NEW!) YWAM Santa Rosa, 4747 Sunshine Ave, Santa Rosa, CA 95409, USAProgressively work through a book of the Bible using the inductive study approach. Week by week, be equipped on HOW to study the Bible and see how it is relevant to our daily lives.<a href="https://www.facebook.com/sharer/sharer.php?u=https://www.ywamsantarosa.org/event-details-registration/bible-equip-study-sign-up&quote=Check%20out%20this%20event.%20Hope%20to%20see%20you%20there!"></a><a href="https://twitter.com/intent/tweet?url=https://www.ywamsantarosa.org/event-details-registration/bible-equip-study-sign-up&text=Check%20out%20this%20event.%20Hope%20to%20see%20you%20there!"></a><a href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.ywamsantarosa.org%2Fevent-details-registration%2Fbible-equip-study-sign-up"></a>
+
