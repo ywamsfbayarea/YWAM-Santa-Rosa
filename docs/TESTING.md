@@ -12,7 +12,7 @@ on every push.
 | Event dates, repeats, calendar files, what counts as past | `python3 tools/test_events.py` | 37 checks pass |
 | No other ministry's name or address is in the repository | `python3 tools/check_names.py` | pass |
 | Form and admin service (sign-in, levels, approvals, saving, form emails; a fake GitHub and mailbox) | `cd service && npm test` | 94 checks pass |
-| The site in a browser, computer and phone sizes (Google Chrome) | `node tools/test_browser.mjs` | 31 checks pass |
+| The site in a browser, computer and phone sizes | `node tools/test_browser.mjs` | 31 checks pass in Google Chrome and 31 in WebKit (Safari's engine) |
 
 The browser test covers: each main page loading without script errors; the name, tagline and three opening buttons;
 the next-events row and its countdown; the events list, its filter, calendar and archive; an event's page with its
@@ -21,8 +21,8 @@ the volunteer, contact and about pages' exact details; old addresses forwarding;
 page opening; and on a phone, that nothing runs off the side, the menu opens, and buttons are large enough to tap.
 
 ## Not yet tested
-- **Safari and Firefox.** The Test workflow also runs the browser test in WebKit (Safari's engine); its first run is on
-  GitHub, not on a developer's computer.
+- **A real iPhone, and Firefox.** WebKit on a computer is Safari's engine but not an iPhone: please open the preview
+  on one. Firefox was not run.
 - **Forms actually sending.** That needs the form service (docs/LAUNCH.md, phase C).
 - **A person using a screen reader.**
 - **Speed on the real host.** Lighthouse on the home page, phone profile, from a plain local server with no

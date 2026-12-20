@@ -24,7 +24,11 @@ const server = http.createServer((req, res) => {
     f = path.join(f, 'index.html');
   }
   if (!fs.existsSync(f)) { res.writeHead(404, { 'Content-Type': 'text/html' }).end(fs.existsSync(path.join(OUT, '404.html')) ? fs.readFileSync(path.join(OUT, '404.html')) : 'not found'); return; }
-  res.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }).end(fs.readFileSync(f));
+  let body = fs.readFileSync(f);
+  // The pages tell browsers to fetch everything over https. Safari's engine applies that to this test server too
+  // (Chrome exempts 127.0.0.1), so that one instruction is left out here; the rest of the security policy stays on.
+  if (f.endsWith('.html')) body = Buffer.from(body.toString('utf8').replace(/;?\s*upgrade-insecure-requests/, ''));
+  res.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }).end(body);
 });
 await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const base = 'http://127.0.0.1:' + server.address().port;
@@ -216,7 +220,12 @@ const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, 
 for (const p of MAIN.concat(['/events/' + sample.slug + '/'])) {
   await check(p + ' fits the screen (nothing runs off the side)', async () => {
     const { page } = await open(phone, p);
-    await page.waitForTimeout(250);
+    if (engine === pw.chromium) {   // (Playwright's phone-sized WebKit settles its screen width a moment after loading, so only Chrome is asked this early)
+      await page.waitForTimeout(150);
+      const early = await page.evaluate(() => document.scrollingElement.scrollWidth - window.innerWidth);
+      assert.ok(early <= 1, 'while photos are still arriving the page is ' + early + 'px wider than the screen');
+    }
+    await page.waitForTimeout(1300);   // and again once the opening motion has finished
     const over = await page.evaluate(() => document.scrollingElement.scrollWidth - window.innerWidth);
     assert.ok(over <= 1, 'page is ' + over + 'px wider than the screen');
     await page.close();
@@ -232,8 +241,9 @@ await check('phone menu opens and lists About, Events, Volunteer, Contact and Do
 });
 await check('buttons are big enough to tap (44 px) on the home page', async () => {
   const { page } = await open(phone, '/');
-  const small = await page.evaluate(() => [...document.querySelectorAll('.hero-btns a, .menu-btn, .search-btn, .ev-btns a')].filter((e) => { const r = e.getBoundingClientRect(); return r.width && (r.height < 40 || r.width < 40); }).map((e) => e.textContent.trim().slice(0, 20)));
-  assert.deepEqual(small, []);
+  await page.waitForTimeout(1600);   // buttons rise into place as the page opens: measure them at rest
+  const small = await page.evaluate(() => [...document.querySelectorAll('.hero-btns a, .menu-btn, .search-btn, .ev-btns a')].filter((e) => { const r = e.getBoundingClientRect(); return r.width && (r.height < 40 || r.width < 40); }).map((e) => (e.textContent.trim().slice(0, 20) || e.className) + ' ' + Math.round(e.getBoundingClientRect().width) + 'x' + Math.round(e.getBoundingClientRect().height)));
+  assert.equal(small.join(' | '), '');
   await page.close();
 });
 await phone.close();
