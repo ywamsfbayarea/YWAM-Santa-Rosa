@@ -39,6 +39,8 @@ for (const [kind, ctxOpt] of [['desktop', { viewport: { width: 1440, height: 900
       else await page.goto(u, { waitUntil: 'networkidle', timeout: 60000 }).catch(() => page.goto(u, { waitUntil: 'load', timeout: 60000 }));
       await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); } window.scrollTo(0, 0); });
       await pause(800);
+      // a full-page picture is one very tall frame: make sure every photo is decoded first, or some are drawn blank
+      await page.evaluate(() => Promise.all([...document.images].filter((i) => i.currentSrc || i.src).map((i) => { i.loading = 'eager'; i.decoding = 'sync'; return i.decode ? i.decode().catch(() => {}) : null; })));
       const h = Math.min(await page.evaluate(() => document.documentElement.scrollHeight), 9000);
       await page.screenshot({ path: path.join(out, kind, name(u) + '.jpg'), type: 'jpeg', quality: 55, fullPage: true, clip: { x: 0, y: 0, width: ctxOpt.viewport.width, height: h } });
       if (opt.dom && kind === 'desktop') {   // the page as the browser finally drew it (after scripts), and its visible words
