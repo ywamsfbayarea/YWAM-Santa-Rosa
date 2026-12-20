@@ -1,0 +1,15 @@
+_site/
+_cache/
+_preview/
+_shots/
+service/node_modules/
+service/.wrangler/
+node_modules/
+.env
+.dev.vars
+*.key
+*.pem
+.DS_Store
+__pycache__/
+audit/_fetch/
+_site_root/
