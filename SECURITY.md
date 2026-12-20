@@ -12,7 +12,7 @@ database behind it, so the usual attacks on a hosted website (plugins, admin log
 
 **Content-Security-Policy.** Every page carries a strict policy (`csp()` in `build.py`): scripts only from this site,
 Cloudflare Web Analytics / Google Analytics (only if turned on) and, on pages with forms, Cloudflare Turnstile.
-Inline scripts are allowed only on a page that contains an administrator-approved code block (none is used today). `object-src 'none'`, `base-uri 'self'`, `form-action` limited to this site and Click & Pledge (allowed by the shared site builder; this site has no such form),
+Inline scripts are allowed only on a page that contains an administrator-approved code block (none is used today). `object-src 'none'`, `base-uri 'self'`, `form-action` limited to this site,
 `upgrade-insecure-requests`. Further headers (`X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`,
 `Permissions-Policy`, HSTS) are added by Cloudflare (docs/CLOUDFLARE.md step 7).
 

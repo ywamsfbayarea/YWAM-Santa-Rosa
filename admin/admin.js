@@ -412,7 +412,7 @@
           fields: [F.text('label', 'Label', { req: true }), F.link('url', 'Link', { req: true, hint: NAV_LINK_HINT })] },
         F.area('footer_note', 'Footer note (optional)', { hint: 'A line of small print at the bottom of every page.' }),
         { k: 'header_buttons', l: 'Header buttons (at most 2: the first is the bright one)', t: 'list', add: 'Add a button', title: function (x) { return x.label || 'New button'; }, sub: function (x) { return x.url || ''; }, blank: { label: '', url: '' },
-          fields: [F.text('label', 'Label', { req: true }), F.link('url', 'Link', { req: true, hint: 'e.g. /apply/ or the Click & Pledge giving link' })] },
+          fields: [F.text('label', 'Label', { req: true }), F.link('url', 'Link', { req: true, hint: 'e.g. /volunteer/ or /donate/' })] },
         { k: 'social', l: 'Social media links (shown in the footer)', t: 'list', add: 'Add a social link', title: function (x) { return x.label || x.url || 'New link'; }, sub: function (x) { return x.url || ''; }, blank: { label: '', url: '' },
           fields: [F.text('label', 'Name (e.g. Instagram)', { req: true }), F.link('url', 'Link', { req: true, hint: 'The full https:// address of the page' })] }] },
     { id: 'announce', grp: 'Every page', file: 'settings.json', title: 'Announcement & contact', page: '', summary: 'Announcement & contact',

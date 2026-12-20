@@ -1014,11 +1014,11 @@ def service_url(st):
 def csp(st, ctx):
     has_code = ctx.get('code')
     script = ["'self'", 'https://static.cloudflareinsights.com', 'https://www.googletagmanager.com']
-    frame = ['https://maps.google.com', 'https://www.google.com', 'https://connect.clickandpledge.com', 'https://www.youtube-nocookie.com',
+    frame = ['https://maps.google.com', 'https://www.google.com', 'https://www.youtube-nocookie.com',
              'https://www.youtube.com', 'https://player.vimeo.com']
     if ctx.get('uses_turnstile'):
         script.append('https://challenges.cloudflare.com'); frame.append('https://challenges.cloudflare.com')
-    if has_code: script += ["'unsafe-inline'", 'https://resources.connect.clickandpledge.com', 'https://connect.clickandpledge.com']
+    if has_code: script += ["'unsafe-inline'"]
     return '; '.join([
         "default-src 'self'",
         'script-src ' + ' '.join(script),
@@ -1027,7 +1027,7 @@ def csp(st, ctx):
         "img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com",
         'frame-src ' + ' '.join(frame),
         "connect-src 'self' %s https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com",
-        "form-action 'self' https://connect.clickandpledge.com",
+        "form-action 'self'",
         "base-uri 'self'",
         "object-src 'none'",
         "upgrade-insecure-requests",

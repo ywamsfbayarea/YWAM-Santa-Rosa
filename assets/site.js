@@ -453,8 +453,8 @@
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '';
     if (/\/apply\/|application\/?$/.test(h)) track('apply_click', { link: h, from: location.pathname });
-    else if (/clickandpledge|\/give|\/donate\//.test(h)) track('give_click', { link: h, from: location.pathname });
-    else if (/join-us|bring-a-team|staff-opportunities|outreach-inquiry/.test(h)) track('volunteer_click', { link: h, from: location.pathname });
+    else if (/ywamsantarosa\.org\/donate|\/donate\//.test(h)) track('give_click', { link: h, from: location.pathname });
+    else if (/\/volunteer\//.test(h)) track('volunteer_click', { link: h, from: location.pathname });
   });
   document.addEventListener('submit', function (e) { var f = e.target; if (f.getAttribute && f.getAttribute('data-form')) track('form_submit', { form: f.getAttribute('data-form') }); }, true);
 })();
