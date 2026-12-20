@@ -1,0 +1,308 @@
+{
+ "path": "/",
+ "title": "Home",
+ "seo_title": "YWAM Santa Rosa - Youth With A Mission Santa Rosa",
+ "description": "Youth With A Mission Santa Rosa (YWAM) is dedicated to missional-lifestyle training and equipping for impactful service locally in Sonoma County and",
+ "type": "index",
+ "sections": [
+  {
+   "id": "top",
+   "items": [
+    {
+     "t": "hero",
+     "kicker": "Youth With A Mission",
+     "title": "YWAM Santa Rosa",
+     "text": "Empowering Generations Through Connection and Belonging in Sonoma County",
+     "slides": [
+      {
+       "src": "uploads/friends-laughing.jpg",
+       "focus": "0.5,0.35"
+      },
+      {
+       "src": "uploads/group-on-street-corner.jpg"
+      },
+      {
+       "src": "uploads/gathering-in-hall.jpg"
+      },
+      {
+       "src": "uploads/team-with-booklets.jpg",
+       "focus": "0.5,0.4"
+      }
+     ],
+     "buttons": [
+      {
+       "text": "Get Involved",
+       "url": "/volunteer/"
+      },
+      {
+       "text": "Explore Events",
+       "url": "/events/",
+       "style": "light"
+      },
+      {
+       "text": "Support Our Mission",
+       "url": "/donate/",
+       "style": "ghost"
+      }
+     ],
+     "cue": "Scroll",
+     "cue_to": "story"
+    }
+   ],
+   "full": true
+  },
+  {
+   "id": "story",
+   "items": [
+    {
+     "t": "feature",
+     "kicker": "Our Story",
+     "title": "Who we are",
+     "image": "uploads/food-boxes.jpg",
+     "alt": "Three people standing behind boxes and bags of food",
+     "html": "<p>Youth With A Mission Santa Rosa (YWAM) is dedicated to missional-lifestyle training and equipping for impactful service locally in Sonoma County and beyond. We are committed to serving alongside our community through practical and compassionate outreach, including community service, youth mentoring, Bible training and cross-cultural engagement. Our equipping trains team members and volunteers for local and global ministry. This approach has established YWAM as a trusted and effective ministry in California for over five decades. To read about our story and more about us, click <u><a href=\"/about/\">here</a></u>.</p><p>Ywam Santa Rosa is proudly part of the YWAM Family of ministries. Visit <u><a href=\"http://www.ywam.org\">ywam.org</a></u> for more information.</p>",
+     "buttons": [
+      {
+       "text": "Our Story",
+       "url": "/about/#our-story",
+       "style": "link"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vision",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 5,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/coast-wildflowers.jpg",
+         "alt": "Wildflowers on a cliff above the ocean",
+         "ratio": 110
+        }
+       ]
+      },
+      {
+       "span": 7,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2>Vision</h2><p>Our vision is a growing Christ-like community that reflects God’s transformative love within Sonoma County and beyond.</p><h2>Mission</h2><p>Our mission is to serve as a catalyst for God’s work by collaborating with others — discipling and equipping them to form a generation of believers and cultivate a vibrant, image-bearing community.</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "background": {
+    "tone": "dark"
+   }
+  },
+  {
+   "id": "ministries",
+   "items": [
+    {
+     "t": "chapter",
+     "kicker": "What we do",
+     "title": "Our Ministries"
+    },
+    {
+     "t": "bento",
+     "items": [
+      {
+       "size": "l",
+       "title": "Prayer Walking",
+       "image": "uploads/prayer-walk-coast.jpg",
+       "alt": "Two people walking a path beside wildflowers",
+       "url": "/events/"
+      },
+      {
+       "size": "s",
+       "tone": "dark",
+       "title": "Youth Mentoring"
+      },
+      {
+       "size": "s",
+       "tone": "sand",
+       "title": "Bible Training",
+       "url": "/events/"
+      },
+      {
+       "size": "s",
+       "title": "Community Outreach",
+       "image": "uploads/food-boxes.jpg",
+       "alt": "Three people standing behind boxes and bags of food"
+      },
+      {
+       "size": "s",
+       "tone": "sea",
+       "title": "Evangelism"
+      },
+      {
+       "size": "w",
+       "title": "Cross-Cultural Missions",
+       "image": "uploads/i-love-ternopil.jpg",
+       "alt": "A sign of large letters that reads I love Ternopil",
+       "url": "/events/"
+      },
+      {
+       "size": "s",
+       "tone": "mist",
+       "title": "Church Partnerships",
+       "url": "/contact/"
+      },
+      {
+       "size": "s",
+       "tone": "dark",
+       "title": "Hospitality and Hosting"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "events",
+   "items": [
+    {
+     "t": "chapter",
+     "kicker": "Join us",
+     "title": "Upcoming Events"
+    },
+    {
+     "t": "events-next",
+     "count": 3
+    },
+    {
+     "t": "button",
+     "text": "Explore Events",
+     "url": "/events/",
+     "align": "center"
+    }
+   ],
+   "background": {
+    "tone": "mist"
+   }
+  },
+  {
+   "id": "recent",
+   "items": [
+    {
+     "t": "chapter",
+     "title": "Recent Ministry"
+    },
+    {
+     "t": "gallery",
+     "columns": 3,
+     "layout": "masonry",
+     "images": [
+      {
+       "src": "uploads/group-on-street-corner.jpg",
+       "alt": "A group standing together on a street corner"
+      },
+      {
+       "src": "uploads/team-with-booklets.jpg",
+       "alt": "A team holding booklets on a street, smiling for a selfie"
+      },
+      {
+       "src": "uploads/living-room-gathering.jpg",
+       "alt": "People sitting together in a living room"
+      },
+      {
+       "src": "uploads/hands-raised.jpg",
+       "alt": "People with their hands raised, seen from above"
+      },
+      {
+       "src": "uploads/gathering-in-hall.jpg",
+       "alt": "A room full of people seated at round tables"
+      },
+      {
+       "src": "uploads/table-group.jpg",
+       "alt": "A group around a table, smiling for a selfie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "get-involved",
+   "items": [
+    {
+     "t": "chapter",
+     "kicker": "Take part",
+     "title": "Get Involved"
+    },
+    {
+     "t": "hscroll",
+     "label": "Ways to get involved",
+     "items": [
+      {
+       "title": "Volunteers",
+       "url": "/volunteer/"
+      },
+      {
+       "title": "Missionaries",
+       "url": "/volunteer/"
+      },
+      {
+       "title": "Churches",
+       "url": "/contact/"
+      },
+      {
+       "title": "Outreach Teams",
+       "url": "/volunteer/"
+      },
+      {
+       "title": "Prayer Partners",
+       "url": "/events/"
+      },
+      {
+       "title": "Financial Supporters",
+       "url": "/donate/"
+      }
+     ]
+    }
+   ],
+   "background": {
+    "tone": "sand"
+   }
+  },
+  {
+   "id": "newsletter",
+   "items": [
+    {
+     "t": "chapter",
+     "kicker": "Newsletter",
+     "title": "Subscribe"
+    },
+    {
+     "t": "form",
+     "name": "Newsletter sign-up",
+     "button": "Subscribe",
+     "thanks": "Thank you for subscribing.",
+     "fields": [
+      {
+       "type": "text",
+       "label": "Name",
+       "required": true
+      },
+      {
+       "type": "email",
+       "label": "Enter Your Email",
+       "required": true
+      }
+     ]
+    }
+   ],
+   "background": {
+    "tone": "dark"
+   }
+  }
+ ],
+ "source": "https://www.ywamsantarosa.org/"
+}

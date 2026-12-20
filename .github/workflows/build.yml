@@ -1,0 +1,84 @@
+name: Build site
+
+# Runs on every change to the site (including edits saved from the admin page, which commit to content/),
+# every morning (so events that have finished move to the archive by themselves), and by hand from the Actions tab.
+on:
+  push:
+    branches: [main, 'claude/**']
+    paths: ['content/**', 'assets/**', 'admin/**', 'build.py', 'tools/check_links.py', 'tools/check_site.py', '.github/workflows/build.yml']
+  schedule:
+    - cron: '17 9 * * *'   # 09:17 UTC = 1:17 / 2:17 am in California
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Reuse resized photos from earlier runs
+        uses: actions/cache@v4
+        with:
+          path: _cache
+          key: photos-v2-${{ hashFiles('content/uploads/**') }}
+          restore-keys: photos-v2-
+      - name: Build
+        run: python3 build.py
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://ywamsantarosa.org' }}
+          # Until launch the site is a staging copy at https://ywamsfbayarea.github.io/YWAM-Santa-Rosa/ that search engines
+          # are told to ignore (noindex + robots.txt Disallow). At launch set the repository variables SITE_BASE=/ and
+          # INDEXING=1 (Settings → Secrets and variables → Actions → Variables; docs/LAUNCH.md step 5).
+          BASE: ${{ vars.SITE_BASE || '/YWAM-Santa-Rosa/' }}
+          INDEXING: ${{ vars.INDEXING || '0' }}
+      - name: Check links and pages
+        run: |
+          BASE="${{ vars.SITE_BASE || '/YWAM-Santa-Rosa/' }}" python3 tools/check_links.py
+          BASE="${{ vars.SITE_BASE || '/YWAM-Santa-Rosa/' }}" python3 tools/check_site.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Is GitHub Pages switched on?
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/${{ github.repository }}/pages" >/dev/null 2>&1; then echo "on=true" >> "$GITHUB_OUTPUT"
+          else echo "on=false" >> "$GITHUB_OUTPUT"; echo "::warning::Built, but not published: turn on GitHub Pages (Settings → Pages → Source: GitHub Actions), then run this workflow again."; fi
+      - id: deployment
+        if: steps.pages.outputs.on == 'true'
+        uses: actions/deploy-pages@v4
+      - name: Purge Cloudflare cache
+        if: steps.pages.outputs.on == 'true'
+        # Only once Cloudflare is in front of the site (docs/CLOUDFLARE.md step 6): repository secret CLOUDFLARE_PURGE_TOKEN
+        # (an API token with only Zone → Cache Purge) and repository variable CLOUDFLARE_ZONE_ID.
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_PURGE_TOKEN }}
+          ZONE: ${{ vars.CLOUDFLARE_ZONE_ID }}
+        run: |
+          if [ -z "$TOKEN" ] || [ -z "$ZONE" ]; then echo "Cloudflare not set up yet: nothing to purge"; exit 0; fi
+          sleep 20   # let GitHub Pages finish switching to the new version
+          curl -sS --fail-with-body -X POST "https://api.cloudflare.com/client/v4/zones/$ZONE/purge_cache" \
+            -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" --data '{"purge_everything":true}' \
+            | grep -q '"success":true' && echo "Cloudflare cache purged" || { echo "::warning::Cloudflare purge failed"; exit 0; }

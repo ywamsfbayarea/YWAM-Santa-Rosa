@@ -1,0 +1,144 @@
+{
+ "site_title": "YWAM Santa Rosa",
+ "tagline": "Empowering Generations Through Connection and Belonging in Sonoma County",
+ "description": "Youth With A Mission Santa Rosa (YWAM) is dedicated to missional-lifestyle training and equipping for impactful service locally in Sonoma County and",
+ "domain": "",
+ "header_solid": true,
+ "logo": "uploads/ywam-santa-rosa-logo.jpg",
+ "footer_logo": "uploads/ywam-santa-rosa-logo.jpg",
+ "favicon": "assets/favicon.png",
+ "touch_icon": "uploads/touch-icon.png",
+ "share_image": "uploads/group-on-street-corner.jpg",
+ "theme_color": "#8B0000",
+ "nav": [
+  {
+   "label": "About",
+   "url": "/about/"
+  },
+  {
+   "label": "Events",
+   "url": "/events/"
+  },
+  {
+   "label": "Volunteer",
+   "url": "/volunteer/"
+  },
+  {
+   "label": "Contact",
+   "url": "/contact/"
+  }
+ ],
+ "header_buttons": [
+  {
+   "label": "Get Involved",
+   "url": "/volunteer/"
+  },
+  {
+   "label": "Donate",
+   "url": "/donate/"
+  }
+ ],
+ "announcement": {
+  "text": "",
+  "url": "",
+  "until": ""
+ },
+ "contact_strip": {
+  "heading": "Get in touch",
+  "subheading": "Contact",
+  "button": "Submit",
+  "thanks": "Thank you. We will get back to you soon.",
+  "fields": [
+   {
+    "type": "text",
+    "label": "First Name",
+    "required": true
+   },
+   {
+    "type": "text",
+    "label": "Last Name",
+    "required": true
+   },
+   {
+    "type": "email",
+    "label": "Email",
+    "required": true
+   },
+   {
+    "type": "textarea",
+    "label": "Comments",
+    "required": true
+   }
+  ]
+ },
+ "contact": {
+  "email": "contact@ywamsantarosa.org",
+  "phone": "",
+  "street": "Po Box 2731",
+  "city": "Santa Rosa",
+  "region": "CA",
+  "postal": "95405",
+  "address": "Po Box 2731\nSanta Rosa, CA 95405"
+ },
+ "social": [
+  {
+   "label": "Instagram",
+   "url": "https://www.instagram.com/ywamsantarosa"
+  },
+  {
+   "label": "Facebook",
+   "url": "https://www.facebook.com/ywamsantarosa"
+  }
+ ],
+ "footer_links": [
+  {
+   "label": "About",
+   "url": "/about/"
+  },
+  {
+   "label": "Events",
+   "url": "/events/"
+  },
+  {
+   "label": "Volunteer",
+   "url": "/volunteer/"
+  },
+  {
+   "label": "Donate",
+   "url": "/donate/"
+  },
+  {
+   "label": "Contact",
+   "url": "/contact/"
+  },
+  {
+   "label": "Privacy Policy",
+   "url": "/privacy-policy/"
+  }
+ ],
+ "footer_note": "",
+ "form_email": "",
+ "turnstile_site_key": "",
+ "google_site_verification": "",
+ "analytics_cloudflare_token": "",
+ "analytics_ga4_id": "",
+ "not_found_html": "<h1>Page not found</h1><p>Sorry, we couldn’t find that page. It may have moved when our website was rebuilt. These may help:</p>",
+ "not_found_links": [
+  {
+   "label": "Events",
+   "url": "/events/"
+  },
+  {
+   "label": "Volunteer",
+   "url": "/volunteer/"
+  },
+  {
+   "label": "Donate",
+   "url": "/donate/"
+  },
+  {
+   "label": "Contact",
+   "url": "/contact/"
+  }
+ ]
+}

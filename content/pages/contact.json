@@ -1,0 +1,74 @@
+{
+ "path": "/contact/",
+ "title": "Contact",
+ "seo_title": "Contact - YWAM Santa Rosa",
+ "description": "We would love to hear from you! We are new at this and if you have feedback or input, please share with us.",
+ "type": "index",
+ "sections": [
+  {
+   "id": "top",
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>Contact</h1>"
+    }
+   ],
+   "background": {
+    "src": "uploads/coast-wildflowers.jpg"
+   }
+  },
+  {
+   "id": "details",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 5,
+       "items": [
+        {
+         "t": "text",
+         "html": "<p>We would love to hear from you! We are new at this and if you have feedback or input, please share with us.</p><p>Po Box 2731<br>Santa Rosa, CA 95405</p><p>(309)621-2470 Melinda or (307)221-0121 Anna</p><p><a href=\"mailto:contact@ywamsantarosa.org\">contact@ywamsantarosa.org</a></p>"
+        }
+       ]
+      },
+      {
+       "span": 7,
+       "items": [
+        {
+         "t": "form",
+         "name": "Contact",
+         "button": "Send",
+         "thanks": "Thank you. We will get back to you soon.",
+         "fields": [
+          {
+           "type": "text",
+           "label": "First Name",
+           "required": true
+          },
+          {
+           "type": "text",
+           "label": "Last Name",
+           "required": true
+          },
+          {
+           "type": "email",
+           "label": "Email",
+           "required": true
+          },
+          {
+           "type": "textarea",
+           "label": "Message"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "source": "https://www.ywamsantarosa.org/contact-9",
+ "contact_strip": false
+}

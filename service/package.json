@@ -1,0 +1,17 @@
+{
+  "name": "ywamsantarosa-admin",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22.19" },
+  "description": "YWAM Santa Rosa website admin service (Cloudflare Worker + D1)",
+  "type": "module",
+  "scripts": {
+    "test": "node test/run.mjs",
+    "dev": "node test/dev.mjs"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "miniflare": "^5.20261208.1",
+    "wrangler": "^4.173.1"
+  }
+}

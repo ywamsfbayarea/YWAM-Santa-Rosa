@@ -1,0 +1,106 @@
+{
+ "path": "/volunteer/",
+ "title": "Volunteer",
+ "seo_title": "Volunteer - YWAM Santa Rosa",
+ "description": "Contact us for Volunteer Opportunities: Social Media, School Staff, Short Term outreaches, Full-Time Missionary, Support Staff, Admin assistance.",
+ "type": "index",
+ "sections": [
+  {
+   "id": "top",
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>Volunteer</h1>"
+    }
+   ],
+   "background": {
+    "src": "uploads/volunteers-outdoors.jpg",
+    "focus": "0.42,0.3"
+   }
+  },
+  {
+   "id": "opportunities",
+   "items": [
+    {
+     "t": "chapter",
+     "title": "Opportunities"
+    },
+    {
+     "t": "bento",
+     "items": [
+      {
+       "size": "w",
+       "tone": "dark",
+       "title": "Social Media"
+      },
+      {
+       "size": "s",
+       "tone": "sand",
+       "title": "School Staff"
+      },
+      {
+       "size": "s",
+       "tone": "mist",
+       "title": "Short Term outreaches"
+      },
+      {
+       "size": "s",
+       "tone": "sea",
+       "title": "Full-Time Missionary"
+      },
+      {
+       "size": "s",
+       "tone": "sand",
+       "title": "Support Staff"
+      },
+      {
+       "size": "w",
+       "tone": "dark",
+       "title": "Admin assistance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contact",
+   "items": [
+    {
+     "t": "chapter",
+     "title": "Contact us for Volunteer Opportunities",
+     "html": "<p><a href=\"mailto:info@ywamsantarosa.org\">info@ywamsantarosa.org</a></p>"
+    },
+    {
+     "t": "form",
+     "name": "Volunteer interest",
+     "button": "Send",
+     "thanks": "Thank you. We will be in touch.",
+     "fields": [
+      {
+       "type": "text",
+       "label": "First Name"
+      },
+      {
+       "type": "text",
+       "label": "Last Name"
+      },
+      {
+       "type": "email",
+       "label": "Email",
+       "required": true
+      },
+      {
+       "type": "textarea",
+       "label": "Message"
+      }
+     ]
+    }
+   ],
+   "background": {
+    "tone": "mist"
+   }
+  }
+ ],
+ "source": "https://www.ywamsantarosa.org/contact-5",
+ "contact_strip": false
+}

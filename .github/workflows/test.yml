@@ -1,0 +1,51 @@
+# Checks every pull request and every push to a working branch: the site builds, links and pages are sound,
+# the form/admin service passes its tests, and no npm package has a known vulnerability.
+name: Test
+on:
+  pull_request:
+  push:
+    branches: ['claude/**']
+    paths-ignore: ['audit/**']
+permissions:
+  contents: read
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r requirements.txt
+      - run: python3 build.py
+        env: { BASE: /YWAM-Santa-Rosa/, INDEXING: '0' }
+      - run: BASE=/YWAM-Santa-Rosa/ python3 tools/check_links.py
+      - run: BASE=/YWAM-Santa-Rosa/ python3 tools/check_site.py
+      - name: Event dates, repeats and calendar files
+        run: python3 tools/test_events.py
+      - name: No other ministry's name or address is left in the repository
+        run: python3 tools/check_names.py
+      - name: The old pages' words are on the new pages
+        run: pip install -q beautifulsoup4==4.12.3 lxml==5.3.0 && python3 tools/wix_outline.py && python3 tools/text_kept.py
+      - name: Every old address still leads somewhere
+        run: python3 tools/url_map.py
+      - name: Browser test (Chromium and WebKit/Safari), on a build with BASE=/
+        run: |
+          OUT=_site_root BASE=/ INDEXING=0 python3 build.py
+          npm i --no-save --no-fund --no-audit playwright@1.63.0
+          npx playwright install --with-deps chromium webkit
+          OUT=_site_root node tools/test_browser.mjs
+          OUT=_site_root BROWSER=webkit node tools/test_browser.mjs
+      - name: No secrets committed
+        run: |
+          if git grep -nE '(re_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|ghp_[A-Za-z0-9]{30,}|0x4AAAAAAA[A-Za-z0-9_-]{20,}|-----BEGIN [A-Z ]*PRIVATE KEY)' -- . ':!audit'; then
+            echo "::error::Something that looks like a key or token is committed"; exit 1; fi
+  service:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: service } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --no-fund
+      - run: node test/run.mjs
+      - run: npm audit --audit-level=high

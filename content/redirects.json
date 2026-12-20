@@ -1,0 +1,173 @@
+{
+ "_about": "Old addresses of the Wix site and where they lead now (docs/URL-MAP.md).",
+ "redirects": [
+  {
+   "from": "/about-1/",
+   "to": "/about/"
+  },
+  {
+   "from": "/event/",
+   "to": "/events/"
+  },
+  {
+   "from": "/contact-9/",
+   "to": "/contact/"
+  },
+  {
+   "from": "/contact-5/",
+   "to": "/volunteer/"
+  },
+  {
+   "from": "/donation-thank-you-page/",
+   "to": "/donate/"
+  },
+  {
+   "from": "/book-online/",
+   "to": "/contact/"
+  },
+  {
+   "from": "/profile/melinda/profile/",
+   "to": "/about/"
+  },
+  {
+   "from": "/event-details-registration/bible-equip-study-sign-up/",
+   "to": "/events/bible-equip-study-sign-up/"
+  },
+  {
+   "from": "/event-details-registration/spring-break-missions-trip/",
+   "to": "/events/spring-break-missions-trip/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-jan/",
+   "to": "/events/third-tuesday-prayer-jan/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-dec/",
+   "to": "/events/third-tuesday-prayer-dec/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-nov/",
+   "to": "/events/third-tuesday-prayer-nov/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-oct/",
+   "to": "/events/third-tuesday-prayer-oct/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-sept/",
+   "to": "/events/third-tuesday-prayer-sept/"
+  },
+  {
+   "from": "/event-details-registration/bible-equip-study-of-1-peter-2026-09-06-13-00/",
+   "to": "/events/bible-equip-study-of-1-peter-2026-09-06-13-00/"
+  },
+  {
+   "from": "/event-details-registration/bible-equip-study-of-1-peter-2026-08-30-13-00/",
+   "to": "/events/bible-equip-study-of-1-peter-2026-08-30-13-00/"
+  },
+  {
+   "from": "/event-details-registration/bible-equip-study-of-1-peter-2026-08-23-13-00/",
+   "to": "/events/bible-equip-study-of-1-peter-2026-08-23-13-00/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-august/",
+   "to": "/events/third-tuesday-prayer-august/"
+  },
+  {
+   "from": "/event-details-registration/bible-equip-study-of-1-peter-2026-08-16-13-00/",
+   "to": "/events/bible-equip-study-of-1-peter-2026-08-16-13-00/"
+  },
+  {
+   "from": "/event-details-registration/bible-equip-study-of-1-peter-2026-08-09-13-00/",
+   "to": "/events/bible-equip-study-of-1-peter-2026-08-09-13-00/"
+  },
+  {
+   "from": "/event-details-registration/bible-equip-study-of-1-peter-2026-08-02-13-00/",
+   "to": "/events/bible-equip-study-of-1-peter-2026-08-02-13-00/"
+  },
+  {
+   "from": "/event-details-registration/bible-equip-study-of-1-peter-2026-07-26-13-00/",
+   "to": "/events/bible-equip-study-of-1-peter-2026-07-26-13-00/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-july/",
+   "to": "/events/third-tuesday-prayer-july/"
+  },
+  {
+   "from": "/event-details-registration/bible-equip-study-of-1-peter-2026-07-19-13-00/",
+   "to": "/events/bible-equip-study-of-1-peter-2026-07-19-13-00/"
+  },
+  {
+   "from": "/event-details-registration/lets-go-prayer-walk/",
+   "to": "/events/lets-go-prayer-walk/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-june/",
+   "to": "/events/third-tuesday-prayer-june/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-may/",
+   "to": "/events/third-tuesday-prayer-may/"
+  },
+  {
+   "from": "/event-details-registration/ywam-santa-rosa-vision-trivia-night/",
+   "to": "/events/ywam-santa-rosa-vision-trivia-night/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-april/",
+   "to": "/events/third-tuesday-prayer-april/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-feb/",
+   "to": "/events/third-tuesday-prayer-feb/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-2026-01-20-18-00/",
+   "to": "/events/third-tuesday-prayer-2026-01-20-18-00/"
+  },
+  {
+   "from": "/event-details-registration/mission-trip-to-ukraine/",
+   "to": "/events/mission-trip-to-ukraine/"
+  },
+  {
+   "from": "/event-details-registration/third-tuesday-prayer-2025-10-21-18-00/",
+   "to": "/events/third-tuesday-prayer-2025-10-21-18-00/"
+  },
+  {
+   "from": "/event-details-registration/serve-in-the-tenderloin-sf/",
+   "to": "/events/serve-in-the-tenderloin-sf/"
+  },
+  {
+   "from": "/booking-calendar/cultural-exchange/",
+   "to": "/contact/"
+  },
+  {
+   "from": "/booking-calendar/donation-consultation/",
+   "to": "/contact/"
+  },
+  {
+   "from": "/booking-calendar/donor-consultation/",
+   "to": "/contact/"
+  },
+  {
+   "from": "/service-page/cultural-exchange/",
+   "to": "/contact/"
+  },
+  {
+   "from": "/service-page/donation-consultation/",
+   "to": "/contact/"
+  },
+  {
+   "from": "/service-page/donor-consultation/",
+   "to": "/contact/"
+  },
+  {
+   "from": "/service-page/mission-training/",
+   "to": "/contact/"
+  },
+  {
+   "from": "/service-page/mission-training-1/",
+   "to": "/contact/"
+  }
+ ]
+}

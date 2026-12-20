@@ -1,0 +1,30 @@
+{
+ "path": "/events/",
+ "title": "Events",
+ "seo_title": "Events - YWAM Santa Rosa",
+ "description": "Upcoming and past events of YWAM Santa Rosa.",
+ "type": "index",
+ "sections": [
+  {
+   "id": "top",
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>Events</h1>"
+    }
+   ],
+   "background": {
+    "src": "uploads/gathering-in-hall.jpg"
+   }
+  },
+  {
+   "id": "all",
+   "items": [
+    {
+     "t": "events"
+    }
+   ]
+  }
+ ],
+ "source": "https://www.ywamsantarosa.org/event"
+}

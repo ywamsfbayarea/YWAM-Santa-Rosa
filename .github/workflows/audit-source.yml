@@ -1,0 +1,53 @@
+# Audits and backs up the existing ywamsantarosa.org (pages, photos, documents, screenshots, public DNS records)
+# and commits the result to audit/ on the branch it ran on. Read-only towards the old site: it only downloads public pages.
+# The December 2026 backup in audit/ was made from a developer's own browser (tools/audit/*.py, screenshots.mjs), not here.
+# This workflow is kept only as a spare way to take a fresh backup by hand from the Actions tab ("Run workflow"),
+# e.g. just before the DNS switch. It never runs by itself.
+name: Audit old site
+
+on:
+  workflow_dispatch:
+    inputs:
+      screenshots:
+        description: 'Also take desktop/phone screenshots'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audit-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq dnsutils whois >/dev/null
+          pip install -q requests==2.32.3 beautifulsoup4==4.12.3 lxml==5.3.0
+      - name: Public DNS, TLS and HTTP headers
+        run: |
+          mkdir -p audit/dns
+          bash tools/audit/dns_export.sh ywamsantarosa.org > audit/dns/public-records.txt || true
+          cat audit/dns/public-records.txt
+      - name: Crawl and back up every page, photo and document
+        run: python3 tools/audit/crawl.py --out audit
+        timeout-minutes: 200
+      - name: Commit the crawl
+        if: ${{ always() }}
+        run: bash tools/audit/commit.sh "Audit of ywamsantarosa.org - pages, files, inventory"
+      - name: Screenshots
+        if: ${{ github.event_name == 'push' || inputs.screenshots }}
+        run: |
+          npm i --no-save --no-fund playwright@1.48.2 >/dev/null && npx playwright install --with-deps chromium >/dev/null
+          node tools/audit/screenshots.mjs --inventory audit/inventory.json --out audit/screenshots --dom audit/source/rendered --wait load --pause 800 && python3 tools/audit/rendered_media.py || echo "::warning::screenshots failed"
+      - name: Commit the screenshots
+        if: ${{ always() }}
+        run: bash tools/audit/commit.sh "Audit of ywamsantarosa.org - desktop and phone screenshots"
